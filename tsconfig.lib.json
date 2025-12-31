@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "jsx": "preserve",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "declaration": true,
+    "declarationDir": "./lib",
+    "emitDeclarationOnly": true,
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "src/vue-shim.d.ts",
+    "src/version.ts",
+    "src/components/uploader/index.ts",
+    "src/components/uploader/FileUploader.vue"
+  ],
+  "exclude": [
+    "node_modules",
+    "**/*.spec.ts",
+    "**/*.test.ts",
+    "src/**/__tests__/*",
+    "src/components/uploader/*.d.ts",
+    "src/components/uploader/ImagePreviewer.vue",
+    "src/components/uploader/RenderSlot.vue",
+    "src/components/uploader/UploadListDefault.vue",
+    "src/components/uploader/UploadListPictureCard.vue",
+    "src/components/uploader/upload-list-props.*",
+    "src/components/uploader/upload-utils.*",
+    "src/components/uploader/locale/**/*"
+  ]
+}

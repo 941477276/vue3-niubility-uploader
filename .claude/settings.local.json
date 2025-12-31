@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev:*)",
+      "Bash(if exist \"E:\\my-project\\vue3-niubility-uploader\\node_modules\\.vite\" rmdir:*)",
+      "Bash(npm run build-lib:*)",
+      "Bash(npm install:*)",
+      "Bash(dir:*)",
+      "Bash(ls:*)",
+      "Bash(npm run build-lib:types:*)",
+      "Bash(cat:*)",
+      "Bash(node:*)",
+      "Bash(npm run build-lib:es:*)",
+      "Bash(find:*)",
+      "Bash(npm run type-check:*)",
+      "Bash(npm run lint)",
+      "Bash(npm run test:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
